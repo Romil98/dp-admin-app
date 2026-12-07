@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="DP Admin" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <title>Drive Protector Admin</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icon.svg" alt="DP Admin" class="brand-icon" />
+        <div>
+          <div class="brand-title">Drive Protector Admin</div>
+          <div class="brand-sub" id="vaultHeaderStatus">Offline Master Vault</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <span id="offlineBadge" class="badge badge-success">Offline Ready</span>
+        <button id="lockVaultBtn" class="btn btn-sm hidden" type="button">Lock</button>
+      </div>
+    </header>
+
+    <main id="appRoot" class="content"></main>
+
+    <nav id="bottomNav" class="bottom-nav hidden">
+      <button type="button" class="nav-item active" data-tab="otp">
+        <span>🔑</span><span>OTP</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="pcs">
+        <span>🖥️</span><span>My PCs</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="sos">
+        <span>🛡️</span><span>Setup / SOS</span>
+      </button>
+      <button type="button" class="nav-item" data-tab="vault">
+        <span>⚙️</span><span>Vault</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="./crypto.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
